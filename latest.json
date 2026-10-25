@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.23",
-    "notes":  "Mise à jour SSI SIMU 0.1.23",
-    "pub_date":  "2026-09-10T18:16:08.8618183Z",
+    "version":  "0.1.24",
+    "notes":  "Mise à jour SSI SIMU 0.1.24",
+    "pub_date":  "2026-10-25T20:49:29.7059671Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUTdvQVFpcjZZZTh4R0JNZU1mUTV6Nzc0Vzd0UkdWWVpnRlVEekJENlpjN0x0NHJlL0Iwc01EYlRzMlh3bzA5QW9JK0V6RzM5OEpSYW0yZmtGV3F3ZXBic3BFSEE4WWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5MDYzMjY3CWZpbGU6c3NpLXNpbXVfMC4xLjIzX3g2NC1zZXR1cC5leGUKYUdkOTNpV3gzWm5FMC9IcWxBa1Z2TUg1SmkwYisrWElsQlhQb2o2NTVscTlHNFFNMnNwZDB2ekQ5UklEVFZkbkJXRkxXcXF5WVpnR2NjUTFvRUthQXc9PQo=",
-                                             "url":  "https://github.com/Michael-Incendis/ssi-simu-updates/releases/download/v0.1.23/ssi-simu_0.1.23_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUTdvQVFpcjZZZTRXREV6SWF0aDlQSHJKR3lmaXFpT2JNRE5BdDNkbGFJaHpnUHpDbVFpTVlxdlozUjg1ejhId2tScTRCWjBNcHRyMU1DK2U2bTNwZkYrLzV3T0pkVGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTYxMzIwCWZpbGU6c3NpLXNpbXVfMC4xLjI0X3g2NC1zZXR1cC5leGUKa2RRcGhTUmhoaktUSC9Fb054SjRVUDhCMTBvVjZoUENMdVdFSHNCWDVwcHI0ekhIRHpSTjQ3WSt3WmNvb0EwTzZMN0gwaGhRdlUzQkxBY3R5Mm13RFE9PQo=",
+                                             "url":  "https://github.com/Michael-Incendis/ssi-simu-updates/releases/download/v0.1.24/ssi-simu_0.1.24_x64-setup.exe"
                                          }
                   }
 }

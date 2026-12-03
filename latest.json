@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.25",
+    "notes":  "Mise à jour SSI SIMU 0.1.25",
+    "pub_date":  "2026-12-03T20:22:41.5891586Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUTdvQVFpcjZZZTc3VUpvSXRub25nWTRtWDFlVnVMRndESVBmV2ZXRjlTSHg2dXNENm02bUV3VENLQTFiTXpTTzZ0QjZCNG83WmwwQlZUQ0ZFSXFDLzVmbm95R0ZhU3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5Mjg3CWZpbGU6c3NpLXNpbXVfMC4xLjI1X3g2NC1zZXR1cC5leGUKeG41SENPaXA5WnJRZGdRM1RNQzZKa0M3N01oTFdEYzZzbHBidjNDd0FXRE9iMVFHSjNCek1ZUXQ4NS9hUHBLb3d3cDhudVM5aWdwcDcxZlZpQzlQQWc9PQo=",
+                                             "url":  "https://github.com/Michael-Incendis/ssi-simu-updates/releases/download/v0.1.25/ssi-simu_0.1.25_x64-setup.exe"
+                                         }
+                  }
+}
